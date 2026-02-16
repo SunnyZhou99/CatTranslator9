@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐱 猫咪翻译器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="cat-emoji">🐱</div>
+        <h1 class="title">猫咪翻译器</h1>
+        <p class="subtitle">听听你的猫咪在说什么</p>
+        
+        <button id="recordBtn" class="record-btn">
+            <span class="btn-icon">🎤</span>
+            <span class="btn-text">翻译猫叫</span>
+        </button>
+        
+        <div id="recordingStatus" class="recording-status hidden">
+            <div class="recording-animation">
+                <span class="wave"></span>
+                <span class="wave"></span>
+                <span class="wave"></span>
+            </div>
+            <p class="recording-text">正在听猫叫... <span id="countdown">3</span>秒</p>
+        </div>
+        
+        <div id="translating" class="translating hidden">
+            <div class="translating-animation">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+            <p class="translating-text">翻译中...</p>
+        </div>
+        
+        <div id="result" class="result hidden">
+            <div class="result-bubble">
+                <div class="result-emoji">💬</div>
+                <p id="resultText" class="result-text"></p>
+            </div>
+            <button id="resetBtn" class="reset-btn">再来一次</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

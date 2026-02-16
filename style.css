@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #FFE4EC 0%, #FFD1DC 50%, #FFB6C1 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 30px;
+    padding: 40px 30px;
+    box-shadow: 0 20px 60px rgba(255, 182, 193, 0.4);
+    max-width: 450px;
+    width: 100%;
+    animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.cat-emoji {
+    font-size: 80px;
+    animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+.title {
+    font-size: 32px;
+    color: #FF6B9D;
+    margin: 20px 0 10px;
+    font-weight: bold;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #FF9BB5;
+    margin-bottom: 30px;
+}
+
+.record-btn {
+    background: linear-gradient(135deg, #FF6B9D 0%, #FF8EAC 100%);
+    color: white;
+    border: none;
+    padding: 15px 50px;
+    font-size: 18px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 5px 20px rgba(255, 107, 157, 0.4);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.record-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(255, 107, 157, 0.5);
+}
+
+.record-btn:active {
+    transform: translateY(0);
+}
+
+.record-btn:disabled {
+    background: #FFB6C1;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.btn-icon {
+    font-size: 24px;
+}
+
+.recording-status {
+    margin-top: 30px;
+}
+
+.recording-animation {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.wave {
+    width: 12px;
+    height: 40px;
+    background: linear-gradient(135deg, #FF6B9D, #FF8EAC);
+    border-radius: 10px;
+    animation: wave 0.8s ease-in-out infinite;
+}
+
+.wave:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.wave:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.wave:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes wave {
+    0%, 100% {
+        transform: scaleY(1);
+    }
+    50% {
+        transform: scaleY(0.5);
+    }
+}
+
+.recording-text {
+    font-size: 18px;
+    color: #FF6B9D;
+    font-weight: bold;
+}
+
+.translating {
+    margin-top: 30px;
+}
+
+.translating-animation {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.dot {
+    width: 16px;
+    height: 16px;
+    background: #FF6B9D;
+    border-radius: 50%;
+    animation: pulse 1.4s ease-in-out infinite;
+}
+
+.dot:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.dot:nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+.dot:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(0.8);
+        opacity: 0.5;
+    }
+    50% {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+}
+
+.translating-text {
+    font-size: 18px;
+    color: #FF6B9D;
+    font-weight: bold;
+}
+
+.result {
+    margin-top: 30px;
+}
+
+.result-bubble {
+    background: linear-gradient(135deg, #FF6B9D 0%, #FF8EAC 100%);
+    color: white;
+    padding: 25px 20px;
+    border-radius: 25px;
+    position: relative;
+    margin-bottom: 20px;
+    animation: popIn 0.5s ease-out;
+    box-shadow: 0 10px 30px rgba(255, 107, 157, 0.4);
+}
+
+@keyframes popIn {
+    0% {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.result-emoji {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.result-text {
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.reset-btn {
+    background: white;
+    color: #FF6B9D;
+    border: 2px solid #FF6B9D;
+    padding: 12px 40px;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: bold;
+}
+
+.reset-btn:hover {
+    background: #FF6B9D;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.hidden {
+    display: none;
+}
