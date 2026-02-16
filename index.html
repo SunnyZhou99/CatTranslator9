@@ -14,7 +14,7 @@
         
         <button id="recordBtn" class="record-btn">
             <span class="btn-icon">🎤</span>
-            <span class="btn-text">翻译猫叫</span>
+            <span class="btn-text" id="btnText">开始录音</span>
         </button>
         
         <div id="recordingStatus" class="recording-status hidden">
@@ -23,7 +23,11 @@
                 <span class="wave"></span>
                 <span class="wave"></span>
             </div>
-            <p class="recording-text">正在听猫叫... <span id="countdown">3</span>秒</p>
+            <p class="recording-text" id="recordingText">正在录音... <span id="countdown">3</span>秒</p>
+        </div>
+        
+        <div id="audioStatus" class="audio-status hidden">
+            <p class="audio-message">请允许麦克风权限以使用录音功能</p>
         </div>
         
         <div id="translating" class="translating hidden">
@@ -39,8 +43,14 @@
             <div class="result-bubble">
                 <div class="result-emoji">💬</div>
                 <p id="resultText" class="result-text"></p>
+                <div class="audio-waveform" id="audioWaveform">
+                    <canvas id="waveformCanvas"></canvas>
+                </div>
             </div>
-            <button id="resetBtn" class="reset-btn">再来一次</button>
+            <div class="result-actions">
+                <button id="replayBtn" class="replay-btn">🔊 重播录音</button>
+                <button id="resetBtn" class="reset-btn">再来一次</button>
+            </div>
         </div>
     </div>
     

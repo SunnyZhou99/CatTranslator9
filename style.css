@@ -97,6 +97,20 @@ body {
     font-size: 24px;
 }
 
+.audio-status {
+    margin-top: 20px;
+    padding: 15px;
+    background: #FFF5F7;
+    border-radius: 15px;
+    border: 2px solid #FFB6C1;
+}
+
+.audio-message {
+    font-size: 14px;
+    color: #FF6B9D;
+    font-weight: bold;
+}
+
 .recording-status {
     margin-top: 30px;
 }
@@ -226,6 +240,44 @@ body {
     font-size: 20px;
     font-weight: bold;
     line-height: 1.5;
+}
+
+.audio-waveform {
+    margin-top: 15px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.3);
+    padding: 5px;
+}
+
+#waveformCanvas {
+    display: block;
+    width: 100%;
+}
+
+.result-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.replay-btn {
+    background: linear-gradient(135deg, #FF6B9D 0%, #FF8EAC 100%);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(255, 107, 157, 0.3);
+}
+
+.replay-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 107, 157, 0.4);
 }
 
 .reset-btn {
