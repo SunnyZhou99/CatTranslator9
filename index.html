@@ -5,12 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>🐱 猫咪翻译器</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
 </head>
 <body>
+    <button id="themeToggle" class="theme-toggle" aria-label="切换主题">
+        <span id="themeIcon">🌙</span>
+    </button>
+    
     <div class="container">
-        <div class="cat-emoji">🐱</div>
+        <div class="cat-emoji" id="catEmoji">🐱</div>
         <h1 class="title">猫咪翻译器</h1>
         <p class="subtitle">听听你的猫咪在说什么</p>
+        
+        <div class="duration-selector">
+            <label>录音时长：</label>
+            <select id="durationSelect">
+                <option value="3">3秒</option>
+                <option value="5" selected>5秒</option>
+                <option value="10">10秒</option>
+            </select>
+        </div>
         
         <button id="recordBtn" class="record-btn">
             <span class="btn-icon">🎤</span>
@@ -23,7 +37,8 @@
                 <span class="wave"></span>
                 <span class="wave"></span>
             </div>
-            <p class="recording-text" id="recordingText">正在录音... <span id="countdown">3</span>秒</p>
+            <p class="recording-text" id="recordingText">正在录音... <span id="countdown">5</span>秒</p>
+            <button id="cancelRecording" class="cancel-btn">取消</button>
         </div>
         
         <div id="audioStatus" class="audio-status hidden">
@@ -48,9 +63,15 @@
                 </div>
             </div>
             <div class="result-actions">
-                <button id="replayBtn" class="replay-btn">🔊 重播录音</button>
+                <button id="copyBtn" class="action-btn">📋 复制</button>
+                <button id="shareBtn" class="action-btn">🔗 分享</button>
+                <button id="replayBtn" class="action-btn">🔊 重播</button>
                 <button id="resetBtn" class="reset-btn">再来一次</button>
             </div>
+        </div>
+        
+        <div id="toast" class="toast hidden">
+            <span id="toastMessage"></span>
         </div>
     </div>
     
